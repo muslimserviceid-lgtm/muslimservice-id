@@ -5,4 +5,4 @@ compatibility_date = "2026-12-17"
 [[d1_databases]]
 binding = "DB"
 database_name = "muslimservice-db"
-database_id = "ISI_DATABASE_ID_DARI_CLOUDFLARE"
+database_id = "4d20c0a5-f6a9-4ee9-88ea-b51cea45aa70"
